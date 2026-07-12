@@ -189,6 +189,6 @@ This project is licensed under the [MIT License](LICENSE).
 ---
 
 ## 🙋 Author
-
+*** PREM KUMAR ***
 Built as a **Data Science & Machine Learning portfolio project**.  
 Feel free to fork, star ⭐, and contribute!
